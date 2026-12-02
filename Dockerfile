@@ -21,7 +21,7 @@ ENV DEBIAN_FRONTEND=noninteractive
 
 RUN apt-get update \
  && apt-get install -y --no-install-recommends \
-      curl ca-certificates libcurl4 libssl3 \
+      curl wget ca-certificates libcurl4 libssl3 \
  && rm -rf /var/lib/apt/lists/*
 
 WORKDIR /opt/miners
