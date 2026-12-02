@@ -25,6 +25,7 @@ run_srb() {
     echo "[srb] starting Pearl miner"
     /opt/miners/srb/SRBMiner-MULTI \
       --disable-cpu \
+            --gpu-id 0 \
       --algorithm pearlhash \
       --pool "${PRL_POOL}" \
       --wallet "${KRYPTEX_EMAIL}/${WORKER}" \
